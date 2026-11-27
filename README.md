@@ -1,70 +1,120 @@
 # Hey, I'm Arslan 👋
 
-### Computer Science Student | AI & Computer Vision | Cybersecurity
+### Computer Science Engineering Student | AI & Computer Vision | Cybersecurity | Robotics
 
-I enjoy building practical technology projects, exploring computer vision, experimenting with robotics, and learning how to secure software systems.
+I'm a Computer Science Engineering student passionate about building practical technology through code, experimentation, and problem-solving.
 
-Currently focused on improving my engineering skills through hands-on projects and continuous learning.
+I enjoy working at the intersection of **Artificial Intelligence, Computer Vision, Cybersecurity, and Robotics**. Most of my learning comes from building projects, solving technical challenges, and turning ideas into working applications.
+
+Currently focused on strengthening my software engineering foundations and developing real-world AI and security applications.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 👁️ [TAP-VISION](https://github.com/Arslan-siddique786/TAP-VISION)
+### 🛡️ [ReconX](https://github.com/alpnoire/ReconX)
 
-Real-time point tracking and motion visualization powered by TAPIR research.
+A cybersecurity reconnaissance project focused on exploring information gathering and security assessment techniques.
 
-**Focus:** Computer Vision · Python · PyTorch
+**Focus:** Python · Cybersecurity · Reconnaissance
 
-### 🛡️ [Intrusion Detection System](https://github.com/Arslan-siddique786/sidas-intrusion-detection)
+### 👁️ [Smart-Cam](https://github.com/alpnoire/Smart-Cam)
 
-A project exploring network or system intrusion detection. See the repository for implementation details.
+A real-time AI-powered surveillance application using YOLO for object detection and tracking.
 
-**Focus:** Python · Cybersecurity
+- Real-time person detection
+- Object tracking with unique IDs
+- Custom restricted-zone monitoring
+- Intrusion and zone-breach alerts
+- Evidence image capture and CSV event logging
 
-### 🤖 Robotics Projects
+**Focus:** Python · YOLO · OpenCV · Computer Vision
 
-Arduino-based experiments including line-following robots, obstacle avoidance, and sensor-driven automation.
+### 🖐️ [AirControl](https://github.com/alpnoire/AirControl)
 
-**Focus:** Arduino · Embedded Systems · Electronics
+A gesture-controlled computer interface that uses a webcam to translate hand movements into mouse interactions.
+
+- Real-time hand tracking
+- Gesture-based cursor movement
+- Pinch-to-click interaction
+- Double-click gestures
+- Two-hand screenshot selection
+
+**Focus:** Python · MediaPipe · OpenCV · Computer Vision
+
 ### 🖐️ [HoloHand | Gesture-Controlled 3D Explorer](https://github.com/alpnoire/HoloHand)
+
 An interactive 3D application that lets users explore exploded models using real-time hand gestures through a webcam.
 
-- 🧠 **Hand tracking:** MediaPipe Hand Landmarker
-- 🎮 **3D rendering:** Three.js
-- ✋ **Gesture controls:** Explode and reassemble models, rotate, zoom, highlight parts, and drag components
-- 🔒 **Privacy-focused:** Camera processing runs in the browser, with no backend or API keys required
+- MediaPipe hand tracking
+- Interactive 3D model visualization
+- Gesture-based rotation, zoom, and component selection
+- Explode and reassemble 3D models
+- Browser-based camera processing
 
 **Models:** Turbofan jet engine, radial aircraft engine, sports car, and human brain.
 
-**Tech stack:** JavaScript · MediaPipe · Three.js · Vite
+**Focus:** JavaScript · MediaPipe · Three.js · Vite
 
+### 🧠 [TAP-VISION](https://github.com/Arslan-siddique786/TAP-VISION)
+
+Real-time point tracking and motion visualization inspired by TAPIR research.
+
+**Focus:** Computer Vision · Python · PyTorch
+
+### 🔐 [Sentinel-X](https://github.com/alpnoire/sentinel-x)
+
+An AI-driven cybersecurity project exploring intrusion detection and security monitoring.
+
+**Focus:** Python · Cybersecurity · PostgreSQL · Redis · Docker
+
+### 🛡️ [Intrusion Detection System](https://github.com/Arslan-siddique786/sidas-intrusion-detection)
+
+A project exploring network or system intrusion detection.
+
+**Focus:** Python · Cybersecurity
+
+### 🤖 Robotics & Embedded Systems
+
+A collection of Arduino and ESP32 experiments involving sensors, automation, and robotics.
+
+Projects include:
+- Line-following robots
+- Obstacle-avoidance systems
+- Smart dustbin automation
+- Smart air and soil monitoring
+- ESP32-based robotics experiments
+
+**Focus:** Arduino · ESP32 · Embedded Systems · Electronics
 
 ---
 
 ## 🧰 Technologies & Tools
 
-- **Languages:** Python, Java
-- **AI & Computer Vision:** PyTorch, machine learning fundamentals
-- **Development:** Git, GitHub, Flask
-- **Hardware:** Arduino, sensors, robotics
-- **Currently learning:** Cybersecurity and practical software engineering
+**Programming:** Python · Java · JavaScript
+
+**AI & Computer Vision:** PyTorch · YOLO · MediaPipe · OpenCV
+
+**Web & Backend:** Flask · Node.js · Three.js
+
+**Databases & Infrastructure:** PostgreSQL · Redis · Supabase · Docker
+
+**Tools:** Git · GitHub · VS Code
+
+**Hardware:** Arduino · ESP32 · Sensors · Robotics
 
 ---
 
-## 🎯 Current Goals
+## 🎯 Current Focus
 
-- Build stronger foundations in cybersecurity.
-- Develop useful AI and computer-vision applications.
-- Improve my coding, debugging, and software development skills.
-- Build projects that solve practical problems.
-
----
-
-## 🤝 Connect
-
-- GitHub: [@alpnoire](https://github.com/alpnoire)
+- Developing practical cybersecurity and intrusion detection solutions.
+- Exploring AI-powered computer vision applications.
+- Improving software engineering and backend development skills.
+- Experimenting with robotics and embedded systems.
+- Building projects that solve real-world problems.
 
 ---
 
-*Learning by building. Improving one project at a time.*
+## 🤝 Let's Connect
+
+- **GitHub:** [@alpnoire](https://github.com/alpnoire)
