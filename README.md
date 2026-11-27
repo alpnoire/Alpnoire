@@ -74,19 +74,32 @@ A project exploring network or system intrusion detection.
 
 **Focus:** Python · Cybersecurity
 
-### 🤖 Robotics & Embedded Systems
+## 🤖 Robotics, IoT & Embedded Systems
 
-A collection of Arduino and ESP32 experiments involving sensors, automation, and robotics.
+Alongside software and AI projects, I have worked on several hardware-based projects involving microcontrollers, sensors, automation, and real-world applications.
 
-Projects include:
+### ☀️ ESP32 Solar System Model
+An interactive educational solar system model built using ESP32, combining electronics and microcontroller-based control.
+
+**Focus:** ESP32 · Embedded Systems · Electronics
+
+### 🚗 ESP32-CAM Surveillance Car
+A camera-equipped robotic vehicle using ESP32-CAM for remote visual monitoring and surveillance.
+
+**Focus:** ESP32-CAM · IoT · Robotics · Wireless Communication
+
+### 💧 Water Quality Monitoring System
+A sensor-based project using a TDS (Total Dissolved Solids) sensor to measure water quality through dissolved-solids readings.
+
+**Focus:** TDS Sensor · Arduino/ESP32 · Sensor Integration · IoT
+
+### 🔧 Other Robotics Experiments
 - Line-following robots
 - Obstacle-avoidance systems
 - Smart dustbin automation
 - Smart air and soil monitoring
+- Sensor-based automation projects
 - ESP32-based robotics experiments
-
-**Focus:** Arduino · ESP32 · Embedded Systems · Electronics
-
 ---
 
 ## 🧰 Technologies & Tools
